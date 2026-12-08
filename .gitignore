@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+.venv/
+/75-python-programs.zip

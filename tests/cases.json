@@ -1,0 +1,500 @@
+[
+  {
+    "path": "programs/01_fundamentals/01_hello_world.py",
+    "inputs": [],
+    "expected": "Hello, World!",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/01_fundamentals/02_print_your_name.py",
+    "inputs": [
+      "Sam"
+    ],
+    "expected": "Hello, Sam!",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/01_fundamentals/03_add_two_numbers.py",
+    "inputs": [
+      "4",
+      "7"
+    ],
+    "expected": "11",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/01_fundamentals/04_basic_calculator.py",
+    "inputs": [],
+    "expected": "Sum: 15\nDifference: 5\nProduct: 50\nQuotient: 2.0",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/01_fundamentals/05_swap_two_variables.py",
+    "inputs": [],
+    "expected": "8 3",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/01_fundamentals/06_convert_celsius_to_fahrenheit.py",
+    "inputs": [],
+    "expected": "77.0",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/01_fundamentals/07_calculate_rectangle_area.py",
+    "inputs": [],
+    "expected": "24",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/01_fundamentals/08_calculate_circle_area.py",
+    "inputs": [],
+    "expected": "28.27",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/01_fundamentals/09_calculate_simple_interest.py",
+    "inputs": [],
+    "expected": "150.0",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/01_fundamentals/10_average_of_three_numbers.py",
+    "inputs": [],
+    "expected": "20.0",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/02_conditions/11_odd_or_even_checker.py",
+    "inputs": [
+      "7"
+    ],
+    "expected": "Odd",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/02_conditions/12_positive_negative_or_zero.py",
+    "inputs": [
+      "-4"
+    ],
+    "expected": "Negative",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/02_conditions/13_largest_of_three_numbers.py",
+    "inputs": [],
+    "expected": "17",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/02_conditions/14_leap_year_checker.py",
+    "inputs": [
+      "2000"
+    ],
+    "expected": "Leap year",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/02_conditions/15_grade_calculator.py",
+    "inputs": [
+      "82"
+    ],
+    "expected": "B",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/02_conditions/16_voting_age_example.py",
+    "inputs": [
+      "18"
+    ],
+    "expected": "Meets example age threshold",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/02_conditions/17_simple_discount_calculator.py",
+    "inputs": [],
+    "expected": "80.00",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/02_conditions/18_divisibility_by_3_and_5.py",
+    "inputs": [
+      "30"
+    ],
+    "expected": "Divisible by both",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/03_loops/19_print_numbers_1_to_100.py",
+    "inputs": [],
+    "expected": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n32\n33\n34\n35\n36\n37\n38\n39\n40\n41\n42\n43\n44\n45\n46\n47\n48\n49\n50\n51\n52\n53\n54\n55\n56\n57\n58\n59\n60\n61\n62\n63\n64\n65\n66\n67\n68\n69\n70\n71\n72\n73\n74\n75\n76\n77\n78\n79\n80\n81\n82\n83\n84\n85\n86\n87\n88\n89\n90\n91\n92\n93\n94\n95\n96\n97\n98\n99\n100",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/03_loops/20_print_even_numbers.py",
+    "inputs": [],
+    "expected": "2\n4\n6\n8\n10\n12\n14\n16\n18\n20",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/03_loops/21_multiplication_table.py",
+    "inputs": [],
+    "expected": "5 x 1 = 5\n5 x 2 = 10\n5 x 3 = 15\n5 x 4 = 20\n5 x 5 = 25\n5 x 6 = 30\n5 x 7 = 35\n5 x 8 = 40\n5 x 9 = 45\n5 x 10 = 50",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/03_loops/22_sum_of_natural_numbers.py",
+    "inputs": [],
+    "expected": "55",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/03_loops/23_factorial_calculator.py",
+    "inputs": [],
+    "expected": "120",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/03_loops/24_prime_number_checker.py",
+    "inputs": [
+      "29"
+    ],
+    "expected": "Prime",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/03_loops/25_fibonacci_sequence.py",
+    "inputs": [],
+    "expected": "[0, 1, 1, 2, 3, 5, 8, 13]",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/03_loops/26_reverse_a_number.py",
+    "inputs": [],
+    "expected": "4321",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/03_loops/27_sum_of_digits.py",
+    "inputs": [],
+    "expected": "10",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/04_strings/28_count_characters.py",
+    "inputs": [],
+    "expected": "12",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/04_strings/29_reverse_a_string.py",
+    "inputs": [],
+    "expected": "nohtyP",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/04_strings/30_palindrome_checker.py",
+    "inputs": [],
+    "expected": "Palindrome",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/04_strings/31_count_vowels.py",
+    "inputs": [],
+    "expected": "5",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/04_strings/32_count_words.py",
+    "inputs": [],
+    "expected": "4",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/04_strings/33_remove_spaces.py",
+    "inputs": [],
+    "expected": "helloworld",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/04_strings/34_character_frequency.py",
+    "inputs": [],
+    "expected": "3",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/04_strings/35_check_anagrams.py",
+    "inputs": [],
+    "expected": "Anagrams",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/05_lists/36_maximum_in_a_list.py",
+    "inputs": [],
+    "expected": "42",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/05_lists/37_minimum_in_a_list.py",
+    "inputs": [],
+    "expected": "4",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/05_lists/38_list_average.py",
+    "inputs": [],
+    "expected": "15.0",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/05_lists/39_remove_duplicates.py",
+    "inputs": [],
+    "expected": "[3, 1, 2]",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/05_lists/40_sort_numbers.py",
+    "inputs": [],
+    "expected": "[1, 2, 5, 8]",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/05_lists/41_second_largest.py",
+    "inputs": [],
+    "expected": "8",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/05_lists/42_merge_two_lists.py",
+    "inputs": [],
+    "expected": "[1, 2, 3, 4]",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/05_lists/43_count_element_occurrences.py",
+    "inputs": [],
+    "expected": "3",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/06_functions/44_greeting_function.py",
+    "inputs": [],
+    "expected": "Hello, Sam!",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/06_functions/45_calculator_using_functions.py",
+    "inputs": [],
+    "expected": "12\n35",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/06_functions/46_recursive_factorial.py",
+    "inputs": [],
+    "expected": "120",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/06_functions/47_generate_a_password.py",
+    "inputs": [],
+    "expected": "[a-zA-Z0-9]{20}",
+    "mode": "regex"
+  },
+  {
+    "path": "programs/06_functions/48_convert_units.py",
+    "inputs": [],
+    "expected": "3500",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/06_functions/49_shopping_bill.py",
+    "inputs": [],
+    "expected": "75.00",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/06_functions/50_quiz_scoring_function.py",
+    "inputs": [],
+    "expected": "2",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/07_dictionaries/51_student_directory.py",
+    "inputs": [],
+    "expected": "Mira",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/07_dictionaries/52_word_frequency.py",
+    "inputs": [],
+    "expected": "{'red': 2, 'blue': 1}",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/07_dictionaries/53_simple_phonebook.py",
+    "inputs": [],
+    "expected": "555-0102",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/07_dictionaries/54_common_list_elements.py",
+    "inputs": [],
+    "expected": "[2, 3]",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/07_dictionaries/55_track_student_marks.py",
+    "inputs": [],
+    "expected": "Mira: 92\nSam: 85",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/07_dictionaries/56_product_inventory.py",
+    "inputs": [],
+    "expected": "{'pens': 12, 'notebooks': 5}",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/08_files/57_write_to_a_text_file.py",
+    "inputs": [],
+    "expected": "Saved: Hello Python",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/08_files/58_read_a_text_file.py",
+    "inputs": [],
+    "expected": "Practice daily",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/08_files/59_count_lines_in_a_file.py",
+    "inputs": [],
+    "expected": "3",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/08_files/60_handle_invalid_number_input.py",
+    "inputs": [
+      "abc"
+    ],
+    "expected": "Please enter a whole number.",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/08_files/61_create_a_csv_file.py",
+    "inputs": [],
+    "expected": "name,score\nSam,85",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/08_files/62_read_and_summarize_csv_data.py",
+    "inputs": [],
+    "expected": "Average: 90.0",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/09_utilities/63_dice_roller.py",
+    "inputs": [],
+    "expected": "[1-6]",
+    "mode": "regex"
+  },
+  {
+    "path": "programs/09_utilities/64_rock_paper_scissors.py",
+    "inputs": [
+      "rock"
+    ],
+    "expected": "You win",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/09_utilities/65_number_guessing_game.py",
+    "inputs": [
+      "3",
+      "7"
+    ],
+    "expected": "Too low\nCorrect!",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/09_utilities/66_countdown_timer.py",
+    "inputs": [],
+    "expected": "3\n2\n1\nDone!",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/09_utilities/67_random_quote_generator.py",
+    "inputs": [],
+    "expected": "(Small steps count\\.|Keep practicing\\.|Curiosity leads to learning\\.)",
+    "mode": "regex"
+  },
+  {
+    "path": "programs/09_utilities/68_simple_expense_tracker.py",
+    "inputs": [],
+    "expected": "Total: 135",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/10_mini_projects/69_to_do_list_application.py",
+    "inputs": [
+      "add Read",
+      "list",
+      "quit"
+    ],
+    "expected": "1. Read",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/10_mini_projects/70_contact_book.py",
+    "inputs": [
+      "add Sam 555-0101",
+      "find Sam",
+      "quit"
+    ],
+    "expected": "555-0101",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/10_mini_projects/71_basic_banking_simulator.py",
+    "inputs": [
+      "deposit 100",
+      "withdraw 30",
+      "balance",
+      "quit"
+    ],
+    "expected": "Balance: 70",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/10_mini_projects/72_student_grade_manager.py",
+    "inputs": [],
+    "expected": "Sam: 85.0\nMira: 95.0",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/10_mini_projects/73_simple_quiz_game.py",
+    "inputs": [
+      "4",
+      "blue"
+    ],
+    "expected": "Score: 2/2",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/10_mini_projects/74_personal_budget_tracker.py",
+    "inputs": [],
+    "expected": "Remaining: 350",
+    "mode": "exact"
+  },
+  {
+    "path": "programs/10_mini_projects/75_menu_driven_utility_toolkit.py",
+    "inputs": [
+      "1",
+      "5",
+      "2",
+      "3",
+      "q"
+    ],
+    "expected": "Square: 25\nDouble: 6",
+    "mode": "exact"
+  }
+]

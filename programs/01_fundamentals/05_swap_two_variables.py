@@ -1,0 +1,5 @@
+"""Swap Two Variables."""
+
+a, b = 3, 8
+a, b = b, a
+print(a, b)
